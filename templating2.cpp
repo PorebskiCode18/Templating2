@@ -64,13 +64,12 @@ int main(){
     order(a, b, c);
     assert(a == 3 && b == 2 && c == 1);
 
-    a = 1; b = 2; c = 3;
+    double a = 1.5; double b = 2.75; double c = 3.3;
     order(a, b, c);
-    assert(a == 3 && b == 2 && c == 1);
+    assert(a == 3.3 && b == 2.75 && c == 1.5);
 
     a = 5; b = 5; c = 2;
     order(a, b, c);
     assert(a == 5 && b == 5 && c == 2);
-
     cout << "Order Tests Passed" << endl;
 }
